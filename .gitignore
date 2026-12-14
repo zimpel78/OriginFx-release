@@ -1,0 +1,17 @@
+# Ignore all root entries except the explicitly included project files.
+/*
+!/.gitignore
+!/src/
+!/docs/
+!/tools/
+/tools/*
+!/tools/StarCatalogGenerator.java
+!/tools/generate_ldn.py
+!/tools/generate_barnard.py
+/docs/*.pdf
+!/gradle/
+!/build.gradle
+!/version.txt
+!/gradlew
+!/gradlew.bat
+!/README.md
