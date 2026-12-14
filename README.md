@@ -53,7 +53,7 @@ Packages are not signed or notarized installers.
 
 The project's quick-start and volunteer testing guides are being reviewed
 separately. For an initial test, obtain a package and the corresponding guides
-from the project maintainer. A packaged platform, by itself, is not a claim of from the project maintainer, nor a claim of
+from the project maintainer. A packaged platform, by itself, is not a claim of
 complete testing on that platform.
 
 ## Project status and licensing
