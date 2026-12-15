@@ -31,7 +31,7 @@ The software is provided under a freeware license, see the following freeware li
 - copy OriginFx only as a personal backup.
 
 **You may not:**
-- redistribute OriginFx or parts of OriginFx not covered by a third-party licenses;
+- redistribute OriginFx or parts of OriginFx not covered by a third-party license accordingly;
 - reverse-engineer, decompile, disassemble or otherwise attempt to derive the source code of OriginFx;
 - sell licenses for the Product;
 - include OriginFx or any parts of OriginFx in any other collection or other product.
