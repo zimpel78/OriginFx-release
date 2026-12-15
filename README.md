@@ -20,8 +20,7 @@ an observing session, or explore catalogs and prepare plans offline.
 - Plan offline using observing recommendations, and connect Stellarium for
   target intake.
 - Browse comet and minor-body catalogs and estimate observing windows. These
-  moving-object entries are currently for planning and information: GoTo,
-  imaging and scheduling for them are not enabled.
+  moving-object entries are for immediate capture and information, scheduling for them is not enabled.
 
 The interface supports English, German, French and Spanish, following the
 computer's language settings.
