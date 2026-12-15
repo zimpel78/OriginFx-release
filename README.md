@@ -57,6 +57,19 @@ The software is provided under a freeware license, see the following freeware li
 The interface supports English, German, French and Spanish, following the
 computer's language settings.
 
+## Getting started
+
+OriginFx is being tested as portable, platform-specific ZIP packages for
+Windows x86-64, Linux x86-64 (glibc), macOS Intel and macOS Apple Silicon.
+Each package includes its own Java runtime. Extract the entire package before
+launching it; the launcher, libraries and runtime must remain together.
+Packages are not signed or notarized installers.
+
+The project's quick-start and volunteer testing guides are being reviewed
+separately. For an initial test, obtain a package and the corresponding guides
+from the project maintainer. A packaged platform, by itself, is not a claim of
+complete testing on that platform.
+
 ## Screenshots
 
 Status view of Origin telescope initialized in demo mode (device identifiers,
@@ -113,17 +126,3 @@ shutdown. OriginFx does not replace them.
   task. Stop the task explicitly and check the reported status.
 - Demo initialization is **not** a simulator for all commands. Use disconnected
   planning for a no-movement introduction.
-
-## Getting started
-
-OriginFx is being tested as portable, platform-specific ZIP packages for
-Windows x86-64, Linux x86-64 (glibc), macOS Intel and macOS Apple Silicon.
-Each package includes its own Java runtime. Extract the entire package before
-launching it; the launcher, libraries and runtime must remain together.
-Packages are not signed or notarized installers.
-
-The project's quick-start and volunteer testing guides are being reviewed
-separately. For an initial test, obtain a package and the corresponding guides
-from the project maintainer. A packaged platform, by itself, is not a claim of
-complete testing on that platform.
-
