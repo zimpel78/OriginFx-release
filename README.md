@@ -65,7 +65,7 @@ The software is provided under a freeware license, see the following freeware li
 
 **Disclaimer & Trademarks:** This is an independent, unofficial software project and is not affiliated with, endorsed, or supported by Celestron Acquisition, LLC. "Celestron" and "Origin" are registered trademarks or trademarks of Celestron Acquisition, LLC in the United States and/or other countries. All product names are used strictly for identification and compatibility purposes.
 
-**Grantor:** The developer is a not-for-profit hobby programmer, located in Germany. OriginFx primary internet address is www.github.com/originfx-release.\
+**Grantor:** The developer is a not-for-profit hobby programmer, located in Germany. OriginFx primary internet address is www.github.com/originfx-release. \
 **Product:** OriginFx is a software program designed to control the Celestron Origin smart telescope using a desktop computer.\
 **Grant:** The developer hereby grants a nonexclusive license to use OriginFx on the following terms\
 **Free License:** The user is allowed to use OriginFx unlimited in duration. This version of OriginFx requires no payment by the user to the developer.\
