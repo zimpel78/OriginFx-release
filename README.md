@@ -26,6 +26,16 @@ an observing session, or explore catalogs and prepare plans offline.
 The interface supports English, German, French and Spanish, following the
 computer's language settings.
 
+## Screenshots
+
+The GoTo catalog includes bundled comet data and predicted observability:
+
+![GoTo target lookup showing the bundled comets catalog and predicted observability](screenshots/goto%20catalog%20target%20comets.png)
+
+Capture analysis brings guiding and image-quality metrics together:
+
+![Capture analysis showing image quality metrics over time](screenshots/quality%20imaging.png)
+
 ## Safety first
 
 Follow the telescope manufacturer's instructions for setup, safe operation and
