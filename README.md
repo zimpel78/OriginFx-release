@@ -28,6 +28,26 @@ computer's language settings.
 
 ## Screenshots
 
+Status view of Origin telescope initialized in demo mode (device identifiers,
+network address and observing coordinates are redacted):
+![Status view of Origin telescope initialized in demo mode](screenshots/main-status.png)
+
+The numbered toolbar buttons are:
+
+| | | | |
+|---|---|---|---|
+| 1 | Session planner | 2 | Mosaic planner |
+| 3 | Look up GoTo target | 4 | File manager |
+| 5 | Calibration library | 6 | Camera control |
+| 7 | Snapshot | 8 | Telemetry |
+| 9 | Firmware update | 10 | Download telescope logs |
+| 11 | Preferences | 12 | Emergency stop |
+| 13 | Restart telescope | 14 | Power off telescope |
+
+The controls on the left select and connect the telescope, start initialization,
+and show connection, initialization, battery, storage and Stellarium status.
+Hover over controls and indicators for tooltips.
+
 The GoTo catalog includes bundled comet data and predicted observability:
 
 ![GoTo target lookup showing the bundled comets catalog and predicted observability](screenshots/catalog%20comets.png)
