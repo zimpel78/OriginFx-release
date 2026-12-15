@@ -30,11 +30,21 @@ computer's language settings.
 
 The GoTo catalog includes bundled comet data and predicted observability:
 
-![GoTo target lookup showing the bundled comets catalog and predicted observability](screenshots/goto%20catalog%20target%20comets.png)
+![GoTo target lookup showing the bundled comets catalog and predicted observability](screenshots/catalog%20comets.png)
 
 Capture analysis brings guiding and image-quality metrics together:
 
 ![Capture analysis showing image quality metrics over time](screenshots/quality%20imaging.png)
+
+Build an observing plan by selecting targets, setting durations and reviewing
+their positions in the camera field of view:
+
+![Session planner with a target list and camera field-of-view preview](screenshots/session-planner.png)
+
+For larger targets, the mosaic planner previews tile coverage and estimated
+exposure:
+
+![Mosaic planner showing a multi-tile plan for the Triangulum Galaxy](screenshots/mosaic-planner.png)
 
 ## Safety first
 
