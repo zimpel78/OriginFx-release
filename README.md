@@ -13,7 +13,7 @@ This repository is intended for publishing pre-built releases and patches. The s
 > production release. Features and supported workflows may change, and not every
 > operation has been verified on every telescope, firmware version or platform.
 
-The software is provided under a freeware license, see the following freeware license:
+The software is provided under a freeware license, see the following license text:
 
 **IMPORTANT: THIS END USER LICENSE AGREEMENT (“EULA”) IS A LEGAL AGREEMENT BETWEEN YOU AND THE DEVELOPER OF ORIGINFX. READ IT CAREFULLY BEFORE DOWNLOADING AND USING ORIGINFX. IT PROVIDES A LICENSE TO USE ORIGINFX. BY DOWNLOADING AND USING ORIGINFX, YOU ARE CONFIRMING YOUR ACCEPTANCE AND AGREEING TO BECOME BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO BE BOUND BY THESE TERMS, DO NOT DOWNLOAD ORIGINFX.**
 
